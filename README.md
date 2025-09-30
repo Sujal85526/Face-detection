@@ -36,21 +36,36 @@ A complete face detection and recognition system built with Python, TensorFlow, 
 - Place it in `~/.kaggle/` directory
 - Set permissions: `chmod 600 ~/.kaggle/kaggle.json`
 
-## 🏗 Project Structure
-face_detection_project/
-├── data/                    # Datasets and training data
-│   ├── raw/                 # Raw downloaded datasets
-│   └── processed/           # Preprocessed data
-├── models/                  # Trained models
-│   ├── face_detector.h5     # Custom CNN model
-│   └── encodings.pkl        # Face encodings
-├── face_detector.py         # Core face detection class
-├── data_loader.py           # Dataset loading utilities
-├── model_trainer.py         # CNN training script
-├── app.py                   # Streamlit web application
-├── requirements.txt         # Python dependencies
-├── README.md               # Project documentation
-└── test_image.jpg          # Sample test image
+## 📋 Directory & File Descriptions
+
+### 📂 Directories
+
+| Directory | Description |
+|-----------|-------------|
+| `data/` | Contains all dataset files and data-related folders |
+| `data/raw/` | Original downloaded datasets from Kaggle/other sources |
+| `data/processed/` | Cleaned and preprocessed data ready for training |
+| `models/` | Stores trained machine learning models and encodings |
+
+### 📄 Files
+
+
+| File | Purpose |
+|------|---------|
+| `face_detector.py` | Main face detection class with MTCNN and OpenCV implementations |
+| `data_loader.py` | Functions for downloading, loading, and preprocessing datasets |
+| `model_trainer.py` | CNN model architecture, training, and evaluation scripts |
+| `app.py` | Streamlit web application for interactive face detection |
+| `requirements.txt` | List of Python package dependencies for the project |
+| `README.md` | Project documentation, setup instructions, and usage guide |
+| `test_image.jpg` | Sample image file for testing face detection functionality |
+
+### 🏗️ Model Files
+
+| Model File | Description |
+|------------|-------------|
+| `face_detector.h5` | Trained TensorFlow/Keras CNN model for face detection |
+| `encodings.pkl` | Serialized face encodings for face recognition tasks |
 
 ## Author
 Sujal
